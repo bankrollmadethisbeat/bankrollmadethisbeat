@@ -54,7 +54,7 @@
 
 <p align="center">I’m BMTB, from Detroit, Michigan. I produce music, develop for FiveM, and build for Assetto Corsa.</p>
 
-<p align="center">I have been producing for 10+ years. My biggest credit is “She In Love wit a Dumper” with Ball Hog q. The full list is on <a href="https://credits.muso.ai/profile/32bb0106-0fca-451f-84d6-1d09b609dd3f/credits"><img src="https://img.shields.io/badge/Muso-EAB308?style=flat&logoColor=white" alt="Muso" /></a>.</p>
+<p align="center">I have been producing for 10+ years. My biggest credit Are Here Check Out The full list is on <a href="https://credits.muso.ai/profile/32bb0106-0fca-451f-84d6-1d09b609dd3f/credits"><img src="https://img.shields.io/badge/Muso-EAB308?style=flat&logoColor=white" alt="Muso" /></a>.</p>
 
 <p align="center">FiveM is seven months in as of October 2026. The scripts run on ESX and QBCore, with ESX as the main framework. Custom skins and chains, clothing and jewelry for FiveM, are on <a href="https://www.bmtbscripts.online/"><img src="https://img.shields.io/badge/bmtbscripts.online-EAB308?style=flat&logo=googlechrome&logoColor=white" alt="bmtbscripts.online" /></a>.</p>
 
